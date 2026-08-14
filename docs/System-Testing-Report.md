@@ -33,8 +33,8 @@
 | Report Version | Date | Author | Software Version / Baseline | Description of Change |
 |---|---|---|---|---|
 | 1.2 | 2026-08-14 | Min Hsuan Wu | v2.0 (`c214408`) | **Executed all fourteen system test procedures manually against a running deployment** and replaced every generated placeholder with observed results. Outcome: 11 PASS, 2 PARTIAL, 1 FAIL. Recorded confirmed defect D-02 (the cart cannot be emptied because `OnPostClear` and `OnPostRemove` do not clear the persisted cart). Updated the requirements baseline, traceability matrix, Q1/Q2/Q3 analysis, version results, defect register, gap register, coverage and engineering assessment to reflect execution. Added discovery RD-05 and decisions SD-08 and SD-09. Revised the release recommendation from Ready with Known Limitations to **Not Ready for Release**. |
-| 1.0 | 2026-08-13 | GitHub Copilot (generated) | v2.0 (`c214408`) | Initial System Testing Report derived from repository inspection. |
 | 1.1 | 2026-08-13 | Min Hsuan Wu | v2.0 (`c214408`) | Student engineering review of v1.0. Corrected RD-01, which incorrectly stated that the admin UI may not invoke `ChangeStatusAsync`; the call exists at `Pages/Admin/Orders.cshtml.cs:61`. Reclassified FR-4.2.2 and FR-4.2.3 from NOT VERIFIED to NOT IMPLEMENTED after confirming no total-consistency check exists in `CheckoutService`. Added the five system test procedures that were referenced in the traceability matrix but never defined (SYS-TC-Auth-01, SYS-TC-Auth-02, SYS-TC-Catalog-01, SYS-TC-Cart-01, SYS-TC-Orders-01). Reformatted all test procedures into rendering-correct tables with per-step expected and actual result columns. Completed the title page and section numbering. |
+| 1.0 | 2026-08-13 | GitHub Copilot (generated) | v2.0 (`c214408`) | Initial System Testing Report derived from repository inspection. |
 
 ---
 
